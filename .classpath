@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="API-gateway/src/main/java"/>
+	<classpathentry kind="src" path="API-gateway/src/test/java"/>
+	<classpathentry kind="src" path="eureka-registry/src/main/java"/>
+	<classpathentry kind="src" path="eureka-registry/src/test/java"/>
+	<classpathentry kind="lib" path="API-gateway/build/libs/API-gateway-0.0.1-SNAPSHOT.jar"/>
+	<classpathentry kind="lib" path="API-gateway/build/libs/API-gateway-0.0.1-SNAPSHOT-plain.jar"/>
+	<classpathentry kind="lib" path="API-gateway/gradle/wrapper/gradle-wrapper.jar"/>
+	<classpathentry kind="lib" path="eureka-registry/gradle/wrapper/gradle-wrapper.jar"/>
+	<classpathentry kind="output" path="API-gateway/bin/main"/>
+</classpath>
